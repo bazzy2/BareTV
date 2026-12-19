@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path
+        android:fillColor="#181D29"
+        android:pathData="M0,0h320v180h-320z" />
+    <!-- Minimalist 2x2 grid emblem -->
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M134,58 h20 a4,4 0 0,1 4,4 v20 a4,4 0 0,1 -4,4 h-20 a4,4 0 0,1 -4,-4 v-20 a4,4 0 0,1 4,-4 z" />
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M166,58 h20 a4,4 0 0,1 4,4 v20 a4,4 0 0,1 -4,4 h-20 a4,4 0 0,1 -4,-4 v-20 a4,4 0 0,1 4,-4 z" />
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M134,94 h20 a4,4 0 0,1 4,4 v20 a4,4 0 0,1 -4,4 h-20 a4,4 0 0,1 -4,-4 v-20 a4,4 0 0,1 4,-4 z" />
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M166,94 h20 a4,4 0 0,1 4,4 v20 a4,4 0 0,1 -4,4 h-20 a4,4 0 0,1 -4,-4 v-20 a4,4 0 0,1 4,-4 z" />
+</vector>

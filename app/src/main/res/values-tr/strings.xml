@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BareTV</string>
+    <string name="welcome_generic">Hoş geldiniz</string>
+    <string name="welcome_named">Hoş geldiniz, %1$s</string>
+    <string name="good_morning_generic">Günaydın</string>
+    <string name="good_morning_named">Günaydın, %1$s</string>
+    <string name="good_afternoon_generic">İyi günler</string>
+    <string name="good_afternoon_named">İyi günler, %1$s</string>
+    <string name="good_evening_generic">İyi akşamlar</string>
+    <string name="good_evening_named">İyi akşamlar, %1$s</string>
+
+    <string name="flow1_question">%1$s ile kaldığınız yerden devam etmek ister misiniz?</string>
+    <string name="flow2_question">Bu saatlerde genellikle %1$s açıyorsunuz. Geçelim mi?</string>
+    <string name="flow2_new_videos">Son 24 saatte yeni video yayınlandı: %1$s</string>
+    <string name="flow2_latest_videos">Takip ettiğiniz kanalların son videoları</string>
+    <string name="flow2_pick_prompt">Hangisini izlemek istersiniz?</string>
+
+    <string name="btn_continue">Devam Et</string>
+    <string name="btn_to_home">Menüye Devam Et</string>
+    <string name="btn_open_app">%1$s Aç</string>
+    <string name="btn_back_home">Menüye Dön</string>
+
+    <string name="section_new_videos">Yeni Videolar</string>
+    <string name="label_all_apps">Uygulamalar</string>
+    <string name="label_preferences">Tercihler</string>
+    <string name="label_settings">Ayarlar</string>
+    <string name="label_close">Kapat</string>
+    <string name="label_save">Kaydet</string>
+
+    <string name="watched">İzlendi</string>
+    <string name="unwatched">İzlenmedi</string>
+
+    <string name="onboarding_title">BareTV\'ye Hoş Geldiniz</string>
+    <string name="onboarding_subtitle">Reklamsız, sade ve alışkanlıklarınızı yalnızca cihaz içinde öğrenen akıllı TV arayüzü.</string>
+    <string name="hint_your_name">Adınız (isteğe bağlı)</string>
+    <string name="btn_start">Başla</string>
+
+    <string name="prefs_title">Tercihler</string>
+    <string name="prefs_sound_on">Ambiyans Sesi: AÇIK</string>
+    <string name="prefs_sound_off">Ambiyans Sesi: KAPALI</string>
+    <string name="prefs_habits_on">Akıllı Öneriler: AÇIK</string>
+    <string name="prefs_habits_off">Akıllı Öneriler: KAPALI</string>
+    <string name="prefs_reset_habits">Öğrenilen Veriyi Sıfırla</string>
+    <string name="prefs_preview_welcome">Açılışı Önizle</string>
+    <string name="prefs_preview_transition">Geçişi Önizle</string>
+    <string name="prefs_add_channel_hint">YouTube @kanal ekle (isteğe bağlı)</string>
+    <string name="prefs_add_channel_btn">Ekle</string>
+    <string name="prefs_habits_summary">Öğrenilen açılış: %1$d · Geçiş: %2$d</string>
+</resources>

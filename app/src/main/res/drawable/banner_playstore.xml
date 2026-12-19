@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path
+        android:fillColor="#101D24"
+        android:pathData="M0,0h320v180h-320z" />
+    <!-- Crisp Play Store geometric prism -->
+    <path
+        android:fillColor="#34A853"
+        android:pathData="M130,52 L176,90 L130,128 Z" />
+    <path
+        android:fillColor="#4285F4"
+        android:pathData="M130,52 L198,90 L176,90 Z" />
+    <path
+        android:fillColor="#FBBC05"
+        android:pathData="M176,90 L198,90 L130,128 Z" />
+    <path
+        android:fillColor="#EA4335"
+        android:pathData="M130,52 L156,90 L130,128 Z" />
+</vector>
