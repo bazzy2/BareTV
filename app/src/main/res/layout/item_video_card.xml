@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:orientation="vertical"
+    android:paddingEnd="28dp">
+
+    <com.bazzy.baretv.SquircleBannerCardView
+        android:id="@+id/videoBannerCard"
+        android:layout_width="220dp"
+        android:layout_height="124dp"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <TextView
+        android:id="@+id/tvVideoTitle"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:ellipsize="end"
+        android:fontFamily="sans-serif-light"
+        android:singleLine="true"
+        android:textColor="#E6FFFFFF"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/tvVideoMeta"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:ellipsize="end"
+        android:fontFamily="sans-serif-light"
+        android:singleLine="true"
+        android:textColor="#78FFFFFF"
+        android:textSize="16sp" />
+</LinearLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path
+        android:fillColor="#1B1F29"
+        android:pathData="M0,0h320v180h-320z" />
+    <!-- Crisp minimalist gear icon -->
+    <path
+        android:strokeColor="#E6FFFFFF"
+        android:strokeWidth="6"
+        android:fillColor="#00000000"
+        android:pathData="M160,64 A26,26 0 1,0 160,116 A26,26 0 1,0 160,64 Z" />
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M155,44 h10 v14 h-10 z M155,122 h10 v14 h-10 z M114,85 h14 v10 h-14 z M192,85 h14 v10 h-14 z" />
+    <path
+        android:fillColor="#1B1F29"
+        android:pathData="M160,78 A12,12 0 1,0 160,102 A12,12 0 1,0 160,78 Z" />
+</vector>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Deep cinematic surface with subtle crimson radial cinema glow -->
+    <path android:pathData="M0,0h320v180h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="160"
+                android:centerY="84"
+                android:gradientRadius="165"
+                android:startColor="#3A080E"
+                android:centerColor="#18060A"
+                android:endColor="#0A0A0D" />
+        </aapt:attr>
+    </path>
+
+    <!-- Crisp iconic Netflix N Ribbon -->
+    <path
+        android:fillColor="#B1060F"
+        android:pathData="M134,36 L151,36 L151,126 L134,123 Z" />
+    <path
+        android:fillColor="#B1060F"
+        android:pathData="M169,36 L186,36 L186,123 L169,126 Z" />
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M134,36 L151,36 L186,123 L169,126 Z" />
+
+    <!-- Subtle minimalist "continue watching" progress bar at bottom -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M48,150 h224 a2,2 0 0,1 0,4 h-224 a2,2 0 0,1 0,-4 z" />
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M48,150 h146 a2,2 0 0,1 0,4 h-146 a2,2 0 0,1 0,-4 z" />
+</vector>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <!-- Pure cinematic Netflix black -->
+    <path
+        android:fillColor="#0D0D10"
+        android:pathData="M0,0h320v180h-320z" />
+    <!-- Crisp Netflix N Ribbon (left bar) -->
+    <path
+        android:fillColor="#B1060F"
+        android:pathData="M132,42 L150,42 L150,138 L132,135 Z" />
+    <!-- Right bar -->
+    <path
+        android:fillColor="#B1060F"
+        android:pathData="M170,42 L188,42 L188,135 L170,138 Z" />
+    <!-- Diagonal foreground ribbon -->
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M132,42 L150,42 L188,135 L170,138 Z" />
+</vector>

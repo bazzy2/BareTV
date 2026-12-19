@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <!-- Deep Max midnight royal blue -->
+    <path
+        android:fillColor="#0B1238"
+        android:pathData="M0,0h320v180h-320z" />
+    <!-- Clean minimalist cinema ring + dot emblem (Max style) -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="7"
+        android:fillColor="#00000000"
+        android:pathData="M160,54 A36,36 0 1,0 160,126 A36,36 0 1,0 160,54 Z" />
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M160,76 A14,14 0 1,0 160,104 A14,14 0 1,0 160,76 Z" />
+</vector>

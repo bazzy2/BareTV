@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <!-- Crisp deep dark cinema surface -->
+    <path
+        android:fillColor="#16161A"
+        android:pathData="M0,0h320v180h-320z" />
+    <!-- Iconic YouTube red rounded play plate (high-res vector, razor sharp) -->
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M214,67 C212.7,62.1 208.9,58.3 204,57 C195.2,54.6 160,54.6 160,54.6 C160,54.6 124.8,54.6 116,57 C111.1,58.3 107.3,62.1 106,67 C103.6,75.8 103.6,90 103.6,90 C103.6,90 103.6,104.2 106,113 C107.3,117.9 111.1,121.7 116,123 C124.8,125.4 160,125.4 160,125.4 C160,125.4 195.2,125.4 204,123 C208.9,121.7 212.7,117.9 214,113 C216.4,104.2 216.4,90 216.4,90 C216.4,90 216.4,75.8 214,67 Z" />
+    <!-- Pure white play triangle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M148,106 L178,90 L148,74 Z" />
+</vector>

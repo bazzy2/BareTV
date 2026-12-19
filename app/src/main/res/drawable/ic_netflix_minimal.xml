@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <!-- Pure, frameless, razor-sharp Netflix N emblem floating directly on pure black -->
+    <path
+        android:fillColor="#B1060F"
+        android:pathData="M18,6 L30,6 L30,66 L18,64 Z" />
+    <path
+        android:fillColor="#B1060F"
+        android:pathData="M42,6 L54,6 L54,64 L42,66 Z" />
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M18,6 L30,6 L54,64 L42,66 Z" />
+</vector>
