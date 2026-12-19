@@ -23,8 +23,9 @@ Stock Android TV home screens are bloated with ads, sponsored rows, and backgrou
   - Physics-based `SpringAnimation` focus with subtle specular lighting and soft depth shadows.
 - **Cinematic Welcome & Transition Flows:**
   - Pure black greeting on TV wake/boot with gently drifting white micro-particles and synthesized organic ambient & water-glide audio cues (can be toggled on/off in Preferences).
-- **Optional Shorts-Filtered YouTube Channel Tracker:**
-  - Add any YouTube `@handle` in Preferences to see regular (non-Shorts) new uploads directly on your home screen, complete with publish times and local Watched/Unwatched state.
+- **Automatic Zero-Login YouTube Channel Discovery (`YouTubeMediaListener`):**
+  - Uses Android's `MediaSessionManager` on-device (no Google sign-in, no API key) to learn which YouTube channels you watch most and automatically tracks their regular (non-Shorts) uploads with local Watched/Unwatched state.
+  - Also supports manually adding any YouTube `@handle` in Preferences.
 - **Bilingual (EN / TR):** Automatically adapts to English or Turkish system language.
 
 ---
