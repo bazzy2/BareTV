@@ -24,7 +24,8 @@ enum class TimeSlot {
 
 data class HabitStats(
     val totalLaunches: Int,
-    val totalTransitions: Int
+    val totalTransitions: Int,
+    val discoveredChannels: Int
 )
 
 /**
@@ -125,6 +126,27 @@ class HabitEngine(context: Context) {
         return if (bestPkg != null && bestCount >= 2 && confidence >= 0.50f) bestPkg else null
     }
 
+    /** Records a YouTube channel observed via MediaSession and returns total watch count */
+    fun recordWatchedYouTubeChannel(channelName: String): Int {
+        if (channelName.isBlank()) return 0
+        val map = loadJsonMap("yt_watched_channels")
+        val next = map.optInt(channelName, 0) + 1
+        map.put(channelName, next)
+        saveJsonMap("yt_watched_channels", map)
+        return next
+    }
+
+    fun getTopWatchedYouTubeChannels(limit: Int = 5): List<Pair<String, Int>> {
+        val map = loadJsonMap("yt_watched_channels")
+        val list = mutableListOf<Pair<String, Int>>()
+        val keys = map.keys()
+        while (keys.hasNext()) {
+            val k = keys.next()
+            list.add(k to map.optInt(k, 0))
+        }
+        return list.sortedByDescending { it.second }.take(limit)
+    }
+
     fun getStats(): HabitStats {
         var launches = 0
         val launchMap = loadJsonMap("slot_launches")
@@ -143,7 +165,9 @@ class HabitEngine(context: Context) {
             val pk = obj.keys()
             while (pk.hasNext()) transitions += obj.optInt(pk.next(), 0)
         }
-        return HabitStats(launches, transitions)
+
+        val ytCount = loadJsonMap("yt_watched_channels").length()
+        return HabitStats(launches, transitions, ytCount)
     }
 
     fun resetAll() {

@@ -4,6 +4,7 @@ import android.util.Xml
 import org.xmlpull.v1.XmlPullParser
 import java.net.HttpURLConnection
 import java.net.URL
+import java.net.URLEncoder
 import java.text.SimpleDateFormat
 import java.util.Locale
 import java.util.TimeZone
@@ -62,6 +63,43 @@ object YouTubeFeedManager {
                     if (!channelId.isNullOrBlank()) {
                         onResult(YouTubeChannel(title, channelId))
                         return@execute
+                    }
+                }
+            } catch (_: Exception) {
+            } finally {
+                conn?.disconnect()
+            }
+            onResult(null)
+        }
+    }
+
+    /** Automatically resolves a YouTube channel display name (from MediaSession) to its UC channel ID */
+    fun resolveChannelByNameAsync(channelName: String, onResult: (YouTubeChannel?) -> Unit) {
+        val clean = channelName.trim()
+        if (clean.isBlank()) {
+            onResult(null)
+            return
+        }
+        executor.execute {
+            var conn: HttpURLConnection? = null
+            try {
+                val q = URLEncoder.encode(clean, "UTF-8")
+                // sp=EgIQAg%3D%3D filters YouTube search results strictly to Channels
+                val url = URL("https://www.youtube.com/results?search_query=$q&sp=EgIQAg%253D%253D")
+                conn = (url.openConnection() as HttpURLConnection).apply {
+                    connectTimeout = 7000
+                    readTimeout = 7000
+                    setRequestProperty("User-Agent", "Mozilla/5.0")
+                }
+                if (conn.responseCode == 200) {
+                    val html = conn.inputStream.bufferedReader().use { it.readText() }
+                    val m = Pattern.compile("\"channelId\":\"(UC[a-zA-Z0-9_-]{22})\"").matcher(html)
+                    if (m.find()) {
+                        val cid = m.group(1)
+                        if (!cid.isNullOrBlank()) {
+                            onResult(YouTubeChannel(clean, cid))
+                            return@execute
+                        }
                     }
                 }
             } catch (_: Exception) {
