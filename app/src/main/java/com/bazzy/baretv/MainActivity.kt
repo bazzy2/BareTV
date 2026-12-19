@@ -81,6 +81,7 @@ class MainActivity : Activity() {
     private lateinit var tvHabitsSummary: TextView
     private lateinit var etUserName: EditText
     private lateinit var etAddChannel: EditText
+    private lateinit var btnAutoYtPermission: TextView
     private lateinit var btnToggleSound: TextView
     private lateinit var btnToggleHabits: TextView
 
@@ -239,6 +240,7 @@ class MainActivity : Activity() {
         tvHabitsSummary = findViewById(R.id.tvHabitsSummary)
         etUserName = findViewById(R.id.etUserName)
         etAddChannel = findViewById(R.id.etAddChannel)
+        btnAutoYtPermission = findViewById(R.id.btnAutoYtPermission)
         btnToggleSound = findViewById(R.id.btnToggleSound)
         btnToggleHabits = findViewById(R.id.btnToggleHabits)
 
@@ -266,8 +268,16 @@ class MainActivity : Activity() {
         val btnPreview2 = findViewById<TextView>(R.id.btnPreviewFlow2)
         val btnReset = findViewById<TextView>(R.id.btnResetHabits)
         val btnSave = findViewById<TextView>(R.id.btnSavePrefs)
-        listOf(btnAddChannel, btnToggleSound, btnToggleHabits, btnPreview1, btnPreview2, btnReset, btnSave, btnCloseAllApps)
+        listOf(btnAddChannel, btnAutoYtPermission, btnToggleSound, btnToggleHabits, btnPreview1, btnPreview2, btnReset, btnSave, btnCloseAllApps)
             .forEach { attachCapsuleFocus(it) }
+
+        btnAutoYtPermission.setOnClickListener {
+            try {
+                startActivity(Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+            } catch (_: Exception) {
+                openSystemSettings()
+            }
+        }
 
         btnAddChannel.setOnClickListener {
             val raw = etAddChannel.text.toString().trim()
@@ -374,9 +384,22 @@ class MainActivity : Activity() {
         etUserName.post { etUserName.requestFocus() }
     }
 
+    private fun isMediaListenerEnabled(): Boolean {
+        val flat = Settings.Secure.getString(contentResolver, "enabled_notification_listeners") ?: return false
+        return flat.contains(packageName)
+    }
+
     private fun syncPrefsUi() {
         val stats = habits.getStats()
-        tvHabitsSummary.text = getString(R.string.prefs_habits_summary, stats.totalLaunches, stats.totalTransitions)
+        tvHabitsSummary.text = getString(
+            R.string.prefs_habits_summary,
+            stats.totalLaunches,
+            stats.totalTransitions,
+            stats.discoveredChannels
+        )
+        btnAutoYtPermission.text = getString(
+            if (isMediaListenerEnabled()) R.string.prefs_auto_yt_on else R.string.prefs_auto_yt_off
+        )
         btnToggleSound.text = getString(if (prefs.ambientSoundEnabled) R.string.prefs_sound_on else R.string.prefs_sound_off)
         btnToggleHabits.text = getString(if (prefs.smartHabitsEnabled) R.string.prefs_habits_on else R.string.prefs_habits_off)
     }

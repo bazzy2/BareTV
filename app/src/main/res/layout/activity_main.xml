@@ -391,10 +391,23 @@
                     android:textSize="18sp" />
             </LinearLayout>
 
+            <TextView
+                android:id="@+id/btnAutoYtPermission"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_capsule_tvos"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:text="@string/prefs_auto_yt_off"
+                android:textColor="#E6FFFFFF"
+                android:textSize="16sp" />
+
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="14dp"
+                android:layout_marginTop="12dp"
                 android:orientation="horizontal">
 
                 <TextView
